@@ -8,6 +8,9 @@ pinned: false
 ---
 
 # A2A Validator 🔬
+
+[Offline MatrixLink delegation checks](docs/matrixlink-profile.md) cover a separate, opt-in task and receipt profile.
+
 ![](assets/a2a-validator.gif)
 
 
